@@ -3,6 +3,10 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
+## [Unreleased] - v1.2.0
+### Added
+- Implemented autosave to the form workspace.
+
 ## 2026-11-26 - v1.1.1
 ### Added
 - Added current version status on news page. 
