@@ -3,9 +3,16 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
-## [Unreleased] - v1.2.0
+## 2026-11-29 - v1.2.0
 ### Added
 - Implemented autosave to the form workspace.
+- Included a manual save button alongside saving on field blur (`focusout`) and checkbox changes (`change`).
+- Incorporated color-coded status text for "Unsaved", "Saving...", "Saved", and "Error saving".
+- Wrote new article for `/news` announcing the release of v1.2.0. 
+
+### Fixed
+- Fixed styling on dropdowns because the font size was too small. 
+- Fixed `img` sizes of Iris's logo and user's profile picture in accounts to match Iris's logo size in the public webpage. 
 
 ## 2026-11-26 - v1.1.1
 ### Added

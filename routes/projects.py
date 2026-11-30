@@ -517,3 +517,41 @@ def delete_document(doc_id):
         flash("Document not found or access denied.", "danger")
 
     return redirect(url_for('dashboard.dashboard'))
+
+@projects_bp.route('/api/autosave', methods=['POST'])
+def autosave():
+    data = request.get_json()
+
+    if data:
+        doc_id = data.get('id')
+        doc = db.session.get(Document, doc_id)
+        if not doc:
+            return jsonify({'status': 'error'}), 400
+
+        raw_json = cipher.decrypt(doc.data_json.encode()).decode()  
+        fields = json.loads(raw_json)
+        draft = data.get("data_json", {})
+
+        for key, value in draft.items():
+            if not key.startswith("answer-"):
+                return jsonify({'status': 'error'}), 400
+            
+            index = int(key.replace("answer-", "")) - 1
+            
+            if not 0 <= index < len(fields): 
+                return jsonify({'status': 'error'}), 400
+            
+            fields[index]['field_answer'] = value
+
+        encrypted_json = cipher.encrypt(json.dumps(fields).encode()).decode()
+        doc.data_json = encrypted_json
+
+        try:
+            db.session.commit()
+            return jsonify({'status': 'saved'}), 200
+        except Exception as e:
+            print(f'Error: {e}')
+            db.session.rollback()
+            return jsonify({'status': 'error'}), 500
+    else:
+        return jsonify({'status': 'error'}), 400

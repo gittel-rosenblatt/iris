@@ -3,6 +3,38 @@ html, body {
     overflow-y: auto;
 }
 
+.save {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.save-btn {
+    font-family: var(--main-font);
+    background-color: var(--iris-purple);
+    color: var(--text-header);
+    border: 2px solid var(--text-header); 
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: var(--font-size-sm);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.save-btn:hover {
+    background-color: var(--text-header); 
+    color: var(--iris-purple); 
+    border: 2px solid var(--iris-purple);
+}
+
+#status {
+    padding: 0;
+    margin: 0;
+    text-align: right;
+}
+
 .project-title h2 {
     text-align: center;
     max-width: 80vw;  
@@ -77,7 +109,7 @@ html, body {
     align-items: center;
     justify-content: center;
     gap: 40px;
-    padding: 15px;
+    padding-bottom: 15px;
     box-sizing:border-box;
 }
 
@@ -140,12 +172,11 @@ html, body {
 
 select {
     width: 100%;
-    padding: 10px 14px;
-    font-size: 0.95rem;
+    padding: 15px 20px;
+    font-size: var(--font-size-sm);
     font-family: inherit;
-    color: #3b1566;
-    background-color: #ffffff;
-    border: 2px solid #6b21a8;
+    color: var(--text-main);
+    border: 2px solid var(--text-header);
     border-radius: 8px;
     outline: none;
     cursor: pointer;
@@ -153,7 +184,7 @@ select {
 }
 
 select:focus {
-    border-color: #4c1d95;
+    border-color: var(--text-main);
     box-shadow: 0 0 0 3px rgba(107, 33, 168, 0.2);
 }
 
@@ -165,7 +196,7 @@ input[type="radio"]:disabled + label {
 }
 
 input[type="radio"] {
-    accent-color: #6b21a8;
+    accent-color: var(--text-header);
     width: 18px;
     height: 18px;
     vertical-align: middle;
@@ -174,7 +205,7 @@ input[type="radio"] {
 
 .radio-container label {
     font-weight: 500;
-    color: #3b1566;
+    color: var(--text-main);
     margin-left: 6px;
     cursor: pointer;
     vertical-align: middle;
@@ -362,6 +393,14 @@ input[type="radio"] {
         margin: 0;
     }
 
+    .save {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    
     .workspace-content {
         padding: 0px;
         gap: 20px;
@@ -390,10 +429,6 @@ input[type="radio"] {
     .workspace-header {
         display: flex;
         flex-direction: column;
-    }
-
-    .question {
-
     }
 
     .edit-link {

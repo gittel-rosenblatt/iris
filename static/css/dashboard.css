@@ -222,10 +222,9 @@ input[type="file"] {
 
 .status-under_review {
     background-color: #FFF3CD;
-    color: #664D03;
-    border-color: #664D03;
+    color: #7a3806;
+    border-color: #7a3806;
 }
-
 
 @media (max-width: 900px) {
     main {

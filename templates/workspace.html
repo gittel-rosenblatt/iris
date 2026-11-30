@@ -107,18 +107,20 @@
     </div>
 
     <div class="workspace-content">
-        <div class="workspace-header">
-            <a href="{{ url_for('dashboard.dashboard') }}" class="btn back-button">← Back to Dashboard</a>
-            <div class="project-title" id="focus" tabindex="-1">
-                <h2><strong>Project:</strong> {{ document.filename }}</h2>
+        <div class="workspace-details">
+            <div class="workspace-header">
+                <a href="{{ url_for('dashboard.dashboard') }}" class="btn back-button">← Back to Dashboard</a>
+                <div class="project-title" id="focus" tabindex="-1">
+                    <h2><strong>Project:</strong> {{ document.filename }}</h2>
+                </div>
+                <select id="question-jump-select">
+                    {% for field in fields %}
+                        <option value="{{ loop.index0 }}">
+                        {{ loop.index }}. {{ field.field_label | truncate(30) }}
+                        </option>
+                    {% endfor %}
+                </select>
             </div>
-            <select id="question-jump-select">
-                {% for field in fields %}
-                    <option value="{{ loop.index0 }}">
-                    {{ loop.index }}. {{ field.field_label | truncate(30) }}
-                    </option>
-                {% endfor %}
-            </select>
         </div>
         
         <section class="progress-bar">
@@ -201,6 +203,10 @@
                 </section>
             </div>
         </form>
+        <div class="save">
+            <p id="status" role="status" data-doc-id="{{ document.id }}">Unsaved</p>
+            <button type="button" class="save-btn" id="save-btn">Save</button>
+        </div>
     </div>
 </main>
 
