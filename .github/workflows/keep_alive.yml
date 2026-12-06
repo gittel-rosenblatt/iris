@@ -11,5 +11,5 @@ jobs:
     steps:
       - name: Ping Supabase Database
         run: |
-          curl -f -s "https://hpbbprpbvjyrsayddmveg.supabase.co/rest/v1/your_table_name?select=id&limit=1" \
+          curl -f -s "https://hpbbprpbvjyrsayddmveg.supabase.co/rest/v1/user?limit=1" \
             -H "apikey: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}"
