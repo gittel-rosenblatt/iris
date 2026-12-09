@@ -3,7 +3,7 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
-## 2026-11-29 - v1.2.0
+## v1.2.0 - 2026-11-29 
 ### Added
 - Implemented autosave to the form workspace.
 - Included a manual save button alongside saving on field blur (`focusout`) and checkbox changes (`change`).
@@ -14,7 +14,7 @@ Note: Formal version logging began after the v1.0.0 release; earlier iterative u
 - Fixed styling on dropdowns because the font size was too small. 
 - Fixed `img` sizes of Iris's logo and user's profile picture in accounts to match Iris's logo size in the public webpage. 
 
-## 2026-11-26 - v1.1.1
+## v1.1.1 - 2026-11-26
 ### Added
 - Added current version status on news page. 
 - Added `<hr>` lines between articles on news page. 
@@ -26,7 +26,7 @@ Note: Formal version logging began after the v1.0.0 release; earlier iterative u
 - Changed title of contact page from `Contact Us & Support | Iris` to `Contact Us & Frequently Asked Questions | Iris`.
 - Rephrased answer to "Are my uploaded PDFs secure?" to include the link to `CHANGELOG.md`. 
 
-## 2026-11-24 - v1.1.0 
+## v1.1.0 - 2026-11-24
 ### Added
 - Created `CHANGELOG.md` to track technical updates across versions.
 - Created `/news` route for the user-facing updates feed. 
@@ -44,7 +44,7 @@ Note: Formal version logging began after the v1.0.0 release; earlier iterative u
 
 ---
 
-## 2026-10-10 - v1.0.0 
+## v1.0.0 - 2026-10-10 
 ### Added
 - Initial public release of Iris (`irisforms.org`) for the Congressional App Challenge.
 - User authentication system (sign up, log in, password reset) with 13+ age verification.
@@ -54,3 +54,16 @@ Note: Formal version logging began after the v1.0.0 release; earlier iterative u
 - Encrypted database storage for user profiles and uploaded files.
 - High-contrast, low-glare UI using `Atkinson Hyperlegible` and responsive `clamp()` typography.
 - Terms of Service, Privacy Policy, Our Story, and Contact & FAQs pages.
+
+---
+
+## [Pre-release] - 2026-06-20
+### Pre-Release Prototype (Streamlit)
+#### Changed
+- Web UI Spike: Migrated early dashboard prototype from Tkinter to Streamlit to explore browser-based accessibility.
+- Architectural Pivot: Deprecated Streamlit approach due to limited control over custom CSS layouts, multi-page routing, and granular accessibility styling—leading to the decision on June 27, 2026 to rebuild in Flask.
+
+### Initial Proof of Concept (Tkinter)
+#### Added
+- Initial Concept Spike: Built an early desktop proof of concept exploring a broad, five-widget accessible hub (time, weather, reminders, email, and document/form previews) with text-to-speech output.
+- Scope Refinement: Narrowed product focus from an all-in-one personal dashboard to a dedicated, accessible digital PDF form assistant (Iris).
