@@ -3,6 +3,10 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
+## v1.2.1 - 2026-12-09
+### Fixed
+- Changed `.form-group input {border: 2px solid var(--iris-purple);}` to `.form-group input {border: 2px solid var(--text-header);}` so that the contrast is higher and easier to see. 
+
 ## v1.2.0 - 2026-11-29 
 ### Added
 - Implemented autosave to the form workspace.

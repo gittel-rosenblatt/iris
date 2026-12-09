@@ -290,7 +290,7 @@ input::-webkit-date-and-time-value {
     padding: 30px;
     border-radius: 12px;
     width: 90%;
-    max-width: 500px;
+    /* max-width: 500px; */
     box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
     border: 2px solid var(--text-header);
 }
@@ -305,9 +305,19 @@ input::-webkit-date-and-time-value {
 .modal-close {
     background: none;
     border: none;
-    font-size: 1.8rem;
+    font-size: var(--font-size-xl);
     cursor: pointer;
     color: var(--text-header);
+}
+
+.modal-close:hover {
+    opacity: 0.7;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
 }
 
 .modal-actions {

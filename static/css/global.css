@@ -458,7 +458,7 @@ footer {
 
 .form-group input, .form-group textarea {
     padding: 16px 18px;
-    border: 2px solid var(--iris-purple);
+    border: 2px solid var(--text-header);
     border-radius: 8px;
     font-family: var(--main-font);
     font-size: var(--font-size-sm);
@@ -469,7 +469,7 @@ footer {
 }
 
 .form-group input:focus, .form-group textarea:focus {
-    outline: 2px solid var(--text-header);
+    outline: 3px solid var(--text-main);
 }
 
 .form button[type="submit"] {

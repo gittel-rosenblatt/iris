@@ -76,7 +76,7 @@ html, body {
 .banner-close {
     background: none;
     border: none;
-    font-size: 1.8rem;
+    font-size: var(--font-size-xl);
     cursor: pointer;
     transition: opacity 0.2s ease;
 }
