@@ -50,31 +50,46 @@
 
 <main id="homepage-main">
     <section class="info-section">
-        <section class="about-iris">
+        <div class="about-iris">
             <h2>About Iris</h2>
-            <p>This is Iris, named after the part of the eye that controls how much light enters the eye. Our goal is simple: to make filling out online forms less of a headache for the visually impaired.</p>
-            <p>Iris transforms static form filling into an accessible, guided workflow. Simply upload your document, interact with clearly organized form fields, and listen back to your input with built-in text-to-speech before saving your completed file.</p>
-            <p>Iris is a simple, easy-to-use tool to make your life a little easier. You can try Iris by clicking the “Get Started” button on the right. I can’t wait to see how Iris helps your digital confidence bloom!</p>
-            <p>If you have any questions or suggestions, contact us through the <a href="{{ url_for('main.contact') }}">contact form</a> or email us at <a href="mailto:contact@irisforms.org">contact@irisforms.org</a>. Don’t hesitate to reach out; we’d love to hear from you!</p>
-        </section>
+            <p>This is Iris, named after the part of the eye that controls how much light 
+                enters the eye. My goal is simple: to make filling out online forms less of 
+                a headache for the visually impaired.</p>
+            <p>Iris transforms static form filling into an accessible, guided workflow. 
+                Simply upload your document, interact with clearly organized form fields, 
+                and listen back to your input with built-in text-to-speech before saving your 
+                completed file.</p>
+            <p>Iris is a simple, easy-to-use tool to make your life a little easier. You can 
+                try Iris by clicking the “Get Started” button on the right. I can’t wait to 
+                see how Iris helps your digital confidence bloom!</p>
+            <p>If you have any questions or suggestions, contact me through the 
+                <a href="{{ url_for('main.contact') }}">contact form</a> or email me at 
+                <a href="mailto:contact@irisforms.org">contact@irisforms.org</a>. Don’t hesitate 
+                to reach out; I’d love to hear from you!</p>
+        </div>
         <hr>
-        <section class="whats-next">
+        <div class="whats-next">
             <h2>What's Next for Iris</h2>
-            <p>We’re constantly improving Iris to make form filling even more effortless. Here is a preview of what’s coming next:</p>
+            <p>I'm constantly trying to improve Iris to make form filling even more effortless. 
+                Here is a preview of what’s coming next:</p>
             <ul>
-                <li><strong>Form Autofill:</strong> Securely saved user profiles that automatically pre-fill recurring fields—like name, address, and contact details—upon upload.</li>
-                <li><strong>Document Renaming:</strong> Flexible PDF customization, allowing you to rename your files directly within the app after uploading.</li>
-                <li><strong>Visual Accessibility Themes:</strong> Personalized display settings that let users customize font styles, text sizes, and color contrast modes on their dashboard.</li>
-                <li><strong>Flat PDF Parsing:</strong> Improved handling of flat PDFs for better compatibility.</li>
-                <li><strong>Other Accessibility:</strong> Other accessibility features based on user feedback.</li>
+                <li><strong>Form Autofill:</strong> Securely saved user profiles that automatically 
+                    pre-fill recurring fields—like name, address, and contact details—upon 
+                    upload.</li>
+                <li><strong>Document Renaming:</strong> Flexible PDF customization, allowing 
+                    you to rename your files directly within the app after uploading.</li>
+                <li><strong>Visual Accessibility Themes:</strong> Personalized display settings 
+                    that let users customize font styles, text sizes, and color contrast modes 
+                    on their dashboard.</li>
+                <li><strong>Flat PDF Parsing:</strong> Improved handling of flat PDFs for better 
+                    compatibility.</li>
+                <li><strong>Other Accessibility:</strong> Other accessibility features based 
+                    on user feedback.</li>
             </ul>
-            <p>We’re always looking for ways to improve Iris. If you have any suggestions, please don’t hesitate to reach out!</p>
-            <p> 
-                Catch the light,<br>
-                Gittel Rosenblatt, <span aria-hidden="true">&lt;3</span><br>
-                Founder
-            </p>
-        </section>
+            <p>I'm always looking for new ways to improve Iris. If you have any suggestions, 
+                please don’t hesitate to reach out!</p>
+            <p>– Gittel <span aria-hidden="true">&lt;3</span></p>
+        </div>
     </section>
     <section class="main-page">
         <section class="get-started">
@@ -84,8 +99,11 @@
         </section>
         <section class="mission-statement">
             <h1>Our Mission</h1>
-            <p>Our mission is to make filling out digital PDFs accessible for visually impaired users, ensuring everyone has the digital independence they deserve.</p>
-            <p>You can learn more about us by visiting <a href="{{ url_for('main.contact') }}">our contact and FAQs page</a> and <a href="{{ url_for('main.story') }}">our story page</a>.</p>
+            <p>Our mission is to make filling out digital PDFs accessible for visually impaired 
+                users, ensuring everyone has the digital independence they deserve.</p>
+            <p>You can learn more about us by visiting 
+                <a href="{{ url_for('main.contact') }}">our contact and FAQs page</a> and 
+                <a href="{{ url_for('main.story') }}">our story page</a>.</p>
         </section>
     </section>
 </main>

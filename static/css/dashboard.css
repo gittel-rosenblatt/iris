@@ -7,7 +7,7 @@ main {
     flex-direction: column;
     padding: clamp(40px, 4%, 90px);
     overflow-y: auto;
-    overflow-x: scroll;
+    overflow-x: hidden;
 }
 
 h1, h2 {
@@ -136,6 +136,12 @@ input[type="file"] {
     border-radius: 12px;
 }
 
+summary.sample-download {
+    gap: 0.5rem;
+    cursor: pointer;
+    font-size: var(--font-size-md);
+}
+
 .project-date {
     font-family: var(--main-font);
     color: var(--main-text);
@@ -158,7 +164,9 @@ input[type="file"] {
     display: flex;
     gap: 40px;
     flex-wrap: nowrap;
-    padding-bottom: 60px;
+    padding: 20px;
+    overflow-y: auto;
+    overflow-x: scroll;
 }
 
 .project-card {

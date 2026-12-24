@@ -154,6 +154,28 @@
                             </button>
                         </div>
                     </form>
+                    <details>
+                        <summary class="sample-download">
+                            <span>Don't have a form? Download a sample PDF to test Iris!</span>
+                        </summary>
+                        <ul>
+                            <li>
+                                <a href="{{ url_for('static', filename='samples/order-form.pdf') }}" download>
+                                    Order Form (Simple — 1 page)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="{{ url_for('static', filename='samples/intake-form.pdf') }}" download>
+                                    New Client Intake Form (Moderate — 1 page)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="{{ url_for('static', filename='samples/fw4.pdf') }}" download>
+                                    IRS Form W-4 (Complex — 5 pages)
+                                </a>
+                            </li>
+                        </ul>
+                    </details>
                 </div>
             </div>
 
