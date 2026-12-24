@@ -3,17 +3,25 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
-## v1.2.2 - 2026-12-23
-### Changed
-- Made the projects grid on the dashboard scroll horizontally rather than the entire page. 
-- Changed sign off to something simpler. 
+# v1.2.3 - 2026-12-24
+### Added 
+- Added a feedback form separate from the contact form that is linked in the view /download pdf page as well as the contact page. 
+- Added a thank you page for the feedback and contact forms instead of Web3Forms' default.
 
+### Changed
+- Changed one of the forms for download on the dashboard to a rental application so that the "moderate" form is actually longer than the "simple" one. 
+
+## v1.2.2 - 2026-12-23
 ### Added
 - Added a place on the dashboard to download sample forms to test Iris with. 
 
 ## v1.2.1 - 2026-12-09
 ### Fixed
 - Changed `.form-group input {border: 2px solid var(--iris-purple);}` to `.form-group input {border: 2px solid var(--text-header);}` so that the contrast is higher and easier to see. 
+
+### Changed
+- Made the projects grid on the dashboard scroll horizontally rather than the entire page. 
+- Changed sign off to something simpler. 
 
 ## v1.2.0 - 2026-11-29 
 ### Added

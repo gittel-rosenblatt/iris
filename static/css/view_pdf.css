@@ -18,6 +18,10 @@ ul, li {
     line-height: 1.6; 
 }
 
+span {
+    font-size: var(--font-size-sm);
+}
+
 .view-tts {
     padding: 3px 10px;
     margin: 10px;

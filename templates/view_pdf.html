@@ -66,9 +66,10 @@
                 <div class="header-download">
                     <h2>Document Review</h2>
                     <p>Document ID: #{{ document.id }}</p>
+                    <p>Enjoyed Iris?<a href="{{ url_for('main.feedback') }}" target="_blank" rel="noopener noreferrer"> Leave us feedback. </a></p>
                 </div>
                 <div class="nav">
-                    <a href="{{ url_for('dashboard.dashboard') }}" class="btn">Back to dashboard</a>
+                    <a href="{{ url_for('dashboard.dashboard') }}" class="btn dash">Back to dashboard</a>
                     <a href="{{ url_for('projects.review_doc', doc_id=document.id) }}" class="btn">Edit Document</a>
                     {% if document.completed_file_path %}
                         <a href="{{ url_for('projects.complete_project', doc_id=document.id) }}" target="_blank" rel="noopener noreferrer" class="btn">Download PDF</a>

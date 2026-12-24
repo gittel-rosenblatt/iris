@@ -23,6 +23,14 @@ def privacy():
 def contact():
     return render_template("contact.html") 
 
+@main_bp.route("/feedback")
+def feedback():
+    return render_template("feedback.html") 
+
+@main_bp.route("/thankyou")
+def thankyou():
+    return render_template("thankyou.html") 
+
 @main_bp.route("/news")
 def news():
     return render_template("news.html") 

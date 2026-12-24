@@ -54,6 +54,7 @@ label {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    padding: 20px 0;
 }
 
 .contact-info p {
@@ -86,6 +87,10 @@ label {
     height: 40px;          
     width: auto;
     display: inline-block;
+}
+
+.feedback {
+    text-align: center;
 }
 
 /* .phone-hours {
