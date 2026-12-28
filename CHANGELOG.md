@@ -3,9 +3,19 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
+# v1.2.4 - 2026-12-28
+### Added
+- Added "guest mode" to the "What's Next" section on the homepage.
+
+### Fixed 
+- Fixed minor wording and typos across the website. 
+
+### Changed 
+- Changed the cursor to `cursor: pointer;` on news summaries so expandable items look clickable. 
+
 # v1.2.3 - 2026-12-24
 ### Added 
-- Added a feedback form separate from the contact form that is linked in the view /download pdf page as well as the contact page. 
+- Added a feedback form separate from the contact form that is linked in the view / download pdf page as well as the contact page. 
 - Added a thank you page for the feedback and contact forms instead of Web3Forms' default.
 
 ### Changed
