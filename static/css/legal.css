@@ -10,7 +10,6 @@
     overflow-x: hidden; 
 }
 
-
 .privacy h1, .terms h1 {
     margin-bottom: 24px;
     color: var(--text-header);
@@ -19,11 +18,9 @@
 
 .privacy h2, .terms h2 {
     background-color: var(--bg-card);
-    margin-top: 40px; 
-    margin-bottom: 16px; 
     text-align: left; 
     font-weight: 700;
-    color: var(--text-main);
+    color: var(--text-header);
 }
 
 .privacy h3, .terms h3 {

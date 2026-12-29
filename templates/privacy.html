@@ -42,9 +42,9 @@
     </div>
 
     <nav class="header-nav">
-        <button aria-hidden="true" type="button" class="btn-tts">
-            <span class="long-text">Listen 🔊</span>
-            <span class="short-text">🔊</span>
+        <button type="button" class="btn-tts" aria-label="Listen to page">
+            <span class="long-text">Listen <span aria-hidden="true">🔊</span></span>
+            <span class="short-text" aria-hidden="true">🔊</span>
         </button>
         <a href="{{ url_for('main.story') }}">Story</a>
         <a href="{{ url_for('auth.login') }}">Login</a>
@@ -55,16 +55,16 @@
     <section class="privacy">
         <article class="legal-doc">
             <section>
-                <h1>PRIVACY POLICY</h1>
-                <p class="last-updated"><strong>Last updated:</strong> November 23, 2026</p>
+                <h2>PRIVACY POLICY</h2>
+                <p class="last-updated"><strong>Last updated:</strong> December 29, 2026</p>
                 <p>Welcome to <strong>Iris</strong> ("we," "us," or "our"). We built Iris to make digital PDF forms
                     accessible to everyone, including visually impaired users. This Privacy Policy explains what
                     data we collect, why we collect it, and how it stays safe.</p>
             </section>
 
             <section id="sec-1">
-                <h2>1. WHAT INFORMATION DO WE COLLECT?</h2>
-                <h3>Personal and Profile Information</h3>
+                <h3>1. WHAT INFORMATION DO WE COLLECT?</h3>
+                <h4>Personal and Profile Information</h4>
                 <p>We collect information that you voluntarily provide when you create an account or set up your
                     profile. This includes:</p>
                 <ul>
@@ -79,36 +79,35 @@
                     automated form-filling features planned to release in Version 2.0 of Iris. They are saved in your account profile so you can reuse them,
                     and they remain stored until you update or delete them.</p>
 
-                <h3>Uploaded Files (PDFs)</h3>
+                <h4>Uploaded Files (PDFs)</h4>
                 <p>When you upload a PDF to make it accessible, we store that file in our database so you can
                     access, read, and manage it across sessions. Your uploaded files stay stored until you
                     explicitly delete them from your dashboard or close your account.</p>
 
-                <h3>Sensitive Information</h3>
+                <h4>Sensitive Information</h4>
                 <p>We do not intentionally collect or process special categories of sensitive personal data. Because
                     our tool helps read and fill general PDFs, please avoid uploading documents containing highly
                     sensitive medical or financial identifiers unless necessary for your workflow.</p>
             </section>
 
             <section id="sec-2">
-                <h2>2. HOW DO WE PROCESS YOUR INFORMATION?</h2>
+                <h3>2. HOW DO WE PROCESS YOUR INFORMATION?</h3>
                 <p>We process your data strictly to deliver and improve Iris:</p>
                 <ul>
                     <li><strong>Account &amp; Authentication:</strong> Managing your login and securing your
                         profile.</li>
                     <li><strong>Service Delivery:</strong> Rendering and storing your uploaded PDFs and profile
                         data.</li>
-                    <li><strong>AI Processing:</strong> Sending text structure from uploaded PDFs through
-                        <strong>Google Cloud AI</strong> to perform document parsing, layout extraction, and text
-                        analysis. Google Cloud AI processes this data under enterprise API terms and does not use
-                        user-submitted documents to train public models.</li>
+                    <li><strong>AI Processing:</strong> Sending text structure from uploaded PDFs through Google 
+                        Cloud AI to perform document parsing, layout extraction, and text analysis under Google 
+                        Cloud AI's enterprise API terms.</li>
                     <li><strong>Support &amp; Communication:</strong> Responding to bug reports or account inquiries
                         sent to <a href="mailto:contact@irisforms.org">contact@irisforms.org</a>.</li>
                 </ul>
             </section>
 
             <section id="sec-3">
-                <h2>3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
+                <h3>3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h3>
                 <p>We do not sell, rent, or trade your personal information or uploaded documents to third parties.
                 </p>
                 <p>We only share data in these limited scenarios:</p>
@@ -123,19 +122,21 @@
             </section>
 
             <section id="sec-4">
-                <h2>4. COOKIES AND TRACKING TECHNOLOGIES</h2>
+                <h3>4. COOKIES AND TRACKING TECHNOLOGIES</h3>
                 <p>We use basic session cookies and local storage strictly to keep you logged in and prevent site 
-                    crashes. We do not use cross-site advertising trackers.</p>
+                    crashes. We do not use cross-site advertising trackers. Our hosting provider may also 
+                    automatically log basic technical information (like IP address and request time) to keep the 
+                    site secure and running properly.</p>
             </section>
 
             <section id="sec-5">
-                <h2>5. ARTIFICIAL INTELLIGENCE-BASED FEATURES</h2>
+                <h3>5. ARTIFICIAL INTELLIGENCE-BASED FEATURES</h3>
                 <p>Our parsing tools rely on Google Cloud AI. Uploaded content is transmitted via encrypted API
                     requests solely to convert inaccessible PDF layouts into screen-reader-friendly text.</p>
             </section>
 
             <section id="sec-6">
-                <h2>6. DATA RETENTION</h2>
+                <h3>6. DATA RETENTION</h3>
                 <p>Your profile data and uploaded PDFs remain stored persistently in our database for as long as
                     your account is active or until you delete specific files. If you delete an item or your
                     account, the data is removed from our active systems. If you delete your account, all 
@@ -143,32 +144,34 @@
             </section>
 
             <section id="sec-7">
-                <h2>7. DATA SECURITY</h2>
+                <h3>7. DATA SECURITY</h3>
                 <p>We use HTTPS/TLS encryption in transit and standard cloud database security controls at rest. No
                     internet transmission is 100% immune to risk, so we encourage strong, unique passwords.</p>
+                <p>If we become aware of a data breach affecting your account information, we will notify you via the
+                    email address associated with your account as promptly as reasonably possible.</p>
             </section>
 
             <section id="sec-8">
-                <h2>8. AGE REQUIREMENT & MINORS</h2>
+                <h3>8. AGE REQUIREMENT &amp; MINORS</h3>
                 <p>Iris is open to students, creators, and individuals age 13 or older. We do not knowingly collect 
                     information from children under 13.</p>
             </section>
 
             <section id="sec-9">
-                <h2>9. YOUR PRIVACY RIGHTS &amp; DATA CONTROL</h2>
+                <h3>9. YOUR PRIVACY RIGHTS &amp; DATA CONTROL</h3>
                 <p>You can view, edit, or delete your profile information and uploaded PDFs at any time directly in
                     your account dashboard. You can delete your account at any time, which will result in the permanent
                     deletion of all associated data.</p>
             </section>
 
             <section id="sec-10">
-                <h2>10. CHANGES TO THIS POLICY</h2>
+                <h3>10. CHANGES TO THIS POLICY</h3>
                 <p>We may update this policy as Iris evolves. Significant changes will be noted with an updated date
                     at the top.</p>
             </section>
 
             <section id="sec-11">
-                <h2>11. CONTACT US</h2>
+                <h3>11. CONTACT US</h3>
                 <p>Questions? Reach out anytime at:</p>
                 <ul>
                     <li><strong>Email:</strong> <a href="mailto:contact@irisforms.org">contact@irisforms.org</a>
@@ -199,29 +202,30 @@
         <nav class="footer-nav">
             <a href="{{ url_for('main.story') }}">
                 <span class="long-text">Our Story</span>
-                <span class="short-text" aria-hidden="true">Story</span>
+                <span class="short-text">Story</span>
             </a>
             <a href="{{ url_for('main.news') }}">
                 <span class="long-text">Iris News</span>
-                <span class="short-text" aria-hidden="true">News</span>
+                <span class="short-text">News</span>
             </a>
             <a href="{{ url_for('main.contact') }}">
                 <span class="long-text">Contact Us</span>
-                <span class="short-text" aria-hidden="true">Contact</span>
+                <span class="short-text">Contact</span>
             </a>
             <a href="https://github.com/gittel-rosenblatt/iris" target="_blank" rel="noopener noreferrer">
                 <span class="long-text">Source Code</span>
-                <span class="short-text" aria-hidden="true" aria-label="Source Code on GitHub (opens in a new tab)">Code</span>
+                <span class="short-text" aria-label="Source Code on GitHub (opens in a new tab)">Code</span>
             </a>
             <a href="{{ url_for('main.privacy') }}">
                 <span class="long-text">Privacy Policy</span>
-                <span class="short-text" aria-hidden="true">Privacy</span>
+                <span class="short-text">Privacy</span>
             </a>
             <a href="{{ url_for('main.terms') }}">
                 <span class="long-text">Terms of Service</span>
-                <span class="short-text" aria-hidden="true">Terms</span>
+                <span class="short-text">Terms</span>
             </a>
         </nav>
+    </div>
 </footer>
 
 </body>

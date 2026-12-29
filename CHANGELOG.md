@@ -3,6 +3,15 @@
 All notable technical changes to Iris will be documented in this file.
 Note: Formal version logging began after the v1.0.0 release; earlier iterative updates between initial deployment (Oct 10, 2026) and v1.0.0 are summarized together below.
 
+# v1.2.5 - 2026-12-29
+### Fixed
+- Fixed the alt text of the image on the story page. 
+- Fixed header/footer screen-reader attributes and HTML heading/tag structure on legal pages.
+
+### Changed 
+- Updated the story on the story page. 
+- Updated Terms of Service and Privacy Policy (added FERPA/regulated-data notice, breach notification language, and standard hosting-log note).
+
 # v1.2.4 - 2026-12-28
 ### Added
 - Added "guest mode" to the "What's Next" section on the homepage.

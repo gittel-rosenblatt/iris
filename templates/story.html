@@ -39,9 +39,9 @@
     </div>
 
     <nav class="header-nav">
-        <button aria-hidden="true"type="button" class="btn-tts">
-            <span class="long-text">Listen 🔊</span>
-            <span class="short-text">🔊</span>
+        <button type="button" class="btn-tts" aria-label="Listen to page">
+            <span class="long-text">Listen <span aria-hidden="true">🔊</span></span>
+            <span class="short-text" aria-hidden="true">🔊</span>
         </button>
         <a href="{{ url_for('main.story') }}">Story</a>
         <a href="{{ url_for('auth.login') }}">Login</a>
@@ -51,35 +51,18 @@
 <main id="story-main">
     <section class="our-story">
         <h2>Our Story</h2>
-        <p>Look in the mirror. Look at your eye. What’s the first thing you notice? It’s your 
-            pupil, isn’t it? Now what’s around your pupil? That ring of color? That’s your 
-            iris.</p>
-        <p>Your iris can be brown, or blue, or green, or hazel. It can be gray, or it can be 
-            multicolored. The color is determined by the amount of melanin in your iris. But 
-            the color doesn’t change its function in any way. Your iris has two main jobs: 
-            light regulation (controlling the amount of light in your eye) and visual focus 
-            (what your vision focuses on).</p>
-        <p>In bright light, your pupil shrinks to protect the retina, and in dim light, it 
-            widens to maximize available light. Your iris also works with the lens and ciliary 
-            muscles to focus on objects.</p>
-        <p>Aside from your eye, an iris is also a flower.</p>
-        <p>An iris flower can come in many different shapes, colors, and sizes. They can be 
-            blue or purple or small or large. Similarly, visual impairment, often just called 
-            “blindness,” is not a one-size-fits-all kind of thing. Some people can see vague 
-            outlines but no details, some can see if things are big enough, and some can’t 
-            see at all.</p>
-        <p>My father has Retinitis Pigmentosa, which is a degenerative genetic eye disease 
-            that causes loss of vision over time. (Degenerative simply means that it deteriorates 
-            over time.) There is no cure and no real cause. My idea for Iris came from my father.</p>
-        <p>It’s hard not being able to see, and he struggles with it every day. One thing I 
-            know is that filling out online forms is a big challenge. That’s where Iris comes 
-            in. Iris is a website that helps visually impaired people fill out their forms.</p>
-        <p>There’s the part of your eye, and there’s the flower, but there’s one more thing my 
-            website is named for, and that is the Greek goddess Iris. In Greek mythology, Iris 
-            is the goddess of rainbows, but she’s also a messenger of the Olympian gods. Think 
-            of my website like that. Iris was a messenger to the Olympians, just like this 
-            website is a messenger for you. The website is like a messenger to help you fill 
-            out your forms.</p>
+        <p>Welcome to Iris! I'm so happy you're here.</p>
+        <p>I named Iris after three things: the part of the eye, the flower, and the Greek 
+            messenger goddess. Like the flower, visual impairment isn't one-size-fits-all. 
+            Some people see vague outlines, some need larger text, and some can't see at all. 
+            And like the goddess Iris, who carried messages between worlds, this tool is 
+            meant to bridge the gap so filling out everyday forms isn't a barrier.</p>
+        <p>My idea for Iris came from my dad, who has Retinitis Pigmentosa, a degenerative 
+            genetic eye disease that causes vision loss over time. Watching how frustrating 
+            inaccessible online forms can be made me want to build something practical that 
+            actually helps.</p>
+        <p>It’s hard not being able to see, and he struggles with it every day. Iris is my 
+            way of taking at least one of those daily frustrations off his plate—and yours.</p>
         <p>I made this for my dad, so before I go, let me say this.</p>
         <p><strong>Iris is dedicated to Adam Rosenblatt.</strong> I hope this website helps 
             you fill out your forms, but more than that, I hope one day I can do more than 
@@ -88,7 +71,7 @@
     </section>
 
     <section class="story-image">
-        <img src="{{ url_for('static', filename='images/story-image.jpeg') }}" alt="Family picture">
+        <img src="{{ url_for('static', filename='images/story-image.jpeg') }}" alt="Silhouette of a father holding hands with three of his children on a beach at sunset, looking out at the ocean.">
     </section>
 </main>
 
@@ -110,27 +93,27 @@
         <nav class="footer-nav">
             <a href="{{ url_for('main.story') }}">
                 <span class="long-text">Our Story</span>
-                <span class="short-text" aria-hidden="true">Story</span>
+                <span class="short-text">Story</span>
             </a>
             <a href="{{ url_for('main.news') }}">
                 <span class="long-text">Iris News</span>
-                <span class="short-text" aria-hidden="true">News</span>
+                <span class="short-text">News</span>
             </a>
             <a href="{{ url_for('main.contact') }}">
                 <span class="long-text">Contact Us</span>
-                <span class="short-text" aria-hidden="true">Contact</span>
+                <span class="short-text">Contact</span>
             </a>
             <a href="https://github.com/gittel-rosenblatt/iris" target="_blank" rel="noopener noreferrer">
                 <span class="long-text">Source Code</span>
-                <span class="short-text" aria-hidden="true" aria-label="Source Code on GitHub (opens in a new tab)">Code</span>
+                <span class="short-text" aria-label="Source Code on GitHub (opens in a new tab)">Code</span>
             </a>
             <a href="{{ url_for('main.privacy') }}">
                 <span class="long-text">Privacy Policy</span>
-                <span class="short-text" aria-hidden="true">Privacy</span>
+                <span class="short-text">Privacy</span>
             </a>
             <a href="{{ url_for('main.terms') }}">
                 <span class="long-text">Terms of Service</span>
-                <span class="short-text" aria-hidden="true">Terms</span>
+                <span class="short-text">Terms</span>
             </a>
         </nav>
 </footer>
